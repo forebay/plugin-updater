@@ -9,7 +9,6 @@ yarn-error.log*
 
 .ai/
 .idea/
-package-lock.json
 .superpowers/
 
 # Generated on the default branch by the release readme job.
